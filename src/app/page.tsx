@@ -62,11 +62,11 @@ export default function LandingPage() {
       description="نقدم تشكيلة حصرية من الأحذية الفاخرة لكل أفراد العائلة."
       leftCarouselItems={[
         {
-          imageSrc: "https://pixabay.com/get/g6ab8ed0667fe7c01fd7082587c111926787088933d346514b8b1f4292cce1c2b94c7e2d59bb39717567ed14c820eaa046b77879d71945b350b259a833d70381c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g6ab8ed0667fe7c01fd7082587c111926787088933d346514b8b1f4292cce1c2b94c7e2d59bb39717567ed14c820eaa046b77879d71945b350b259a833d70381c_1280.jpg?_wi=1",
           imageAlt: "Hero 1",
         },
         {
-          imageSrc: "https://pixabay.com/get/gfd5bb9fd4c4e06c1cd5edcbf5ae35ba869a712be458d491d004ac2c3fddb4f8d9feb522e098e282ef88a89a6b21bd650c009ecd3a8fe07712f6130d0035b7077_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gfd5bb9fd4c4e06c1cd5edcbf5ae35ba869a712be458d491d004ac2c3fddb4f8d9feb522e098e282ef88a89a6b21bd650c009ecd3a8fe07712f6130d0035b7077_1280.jpg?_wi=1",
           imageAlt: "Hero 2",
         },
         {
@@ -167,7 +167,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="قصة العزب"
       description="منذ سنوات، ونحن نكرس جهودنا لاختيار أفضل الأحذية التي تجمع بين الراحة والجمال لكل الأجيال."
-      imageSrc="https://pixabay.com/get/gaf7a7a135e6b7b2e2b57350ae0ee24c2820358bd1deb4acb2ef1371c14b52192ab9dac7406e955699453d27b583303abc8a01321918805265347c027aa7c0280_1280.jpg"
+      imageSrc="https://pixabay.com/get/gaf7a7a135e6b7b2e2b57350ae0ee24c2820358bd1deb4acb2ef1371c14b52192ab9dac7406e955699453d27b583303abc8a01321918805265347c027aa7c0280_1280.jpg?_wi=1"
       imageAlt="About Store"
     />
   </div>
@@ -183,14 +183,14 @@ export default function LandingPage() {
           title: "أحذية الرجال",
           description: "أناقة يومية ورسمية",
           tag: "جديد",
-          imageSrc: "https://pixabay.com/get/g768a99997e62634a628f0d4d9e6e769864610fe3595206d16915c23a8e2c6456f9763c606ba7742f85aea49da199b48b6607cbd83293b5489b57ff06bed4f946_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g768a99997e62634a628f0d4d9e6e769864610fe3595206d16915c23a8e2c6456f9763c606ba7742f85aea49da199b48b6607cbd83293b5489b57ff06bed4f946_1280.jpg?_wi=1",
         },
         {
           id: "m2",
           title: "أحذية النساء",
           description: "تصاميم عصرية لكل مناسبة",
           tag: "جديد",
-          imageSrc: "https://pixabay.com/get/g3b4ee2c47cb553d49c6b985c774f677c5c0f4d9cf500c117feb1aaf49f43ac34ea97d391679bcfc3577e1e02010323443ad86fa2e560e31485b4cd7cb647e68d_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3b4ee2c47cb553d49c6b985c774f677c5c0f4d9cf500c117feb1aaf49f43ac34ea97d391679bcfc3577e1e02010323443ad86fa2e560e31485b4cd7cb647e68d_1280.jpg?_wi=1",
         },
         {
           id: "m3",
@@ -307,7 +307,7 @@ export default function LandingPage() {
           quote: "أحذية مريحة وأنيقة جداً!",
           tag: "راضي",
           avatarSrc: "https://pixabay.com/get/g9c94a9206c24218024647d672f543db6e8e3f4eaf7b4569444ab3ef66afd58a41d678cf70746ad734a1a1aeddeb3005a2fcbdb6f9a1415d00652687ec8f4fe00_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g6ab8ed0667fe7c01fd7082587c111926787088933d346514b8b1f4292cce1c2b94c7e2d59bb39717567ed14c820eaa046b77879d71945b350b259a833d70381c_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g6ab8ed0667fe7c01fd7082587c111926787088933d346514b8b1f4292cce1c2b94c7e2d59bb39717567ed14c820eaa046b77879d71945b350b259a833d70381c_1280.jpg?_wi=2",
           imageAlt: "happy customer fashion store",
         },
         {
@@ -318,7 +318,7 @@ export default function LandingPage() {
           quote: "الجودة ممتازة والتعامل راقي.",
           tag: "راضي",
           avatarSrc: "https://pixabay.com/get/gaca81c31d44ce4e6e5326601006685630b125e1317f64c7076123a6221813ac449d6cd8aedb3b2518b7f1639eb0533d7317a3d74f318da03b7da574b4530a888_1280.jpg",
-          imageSrc: "https://pixabay.com/get/gfd5bb9fd4c4e06c1cd5edcbf5ae35ba869a712be458d491d004ac2c3fddb4f8d9feb522e098e282ef88a89a6b21bd650c009ecd3a8fe07712f6130d0035b7077_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gfd5bb9fd4c4e06c1cd5edcbf5ae35ba869a712be458d491d004ac2c3fddb4f8d9feb522e098e282ef88a89a6b21bd650c009ecd3a8fe07712f6130d0035b7077_1280.jpg?_wi=2",
           imageAlt: "happy customer fashion store",
         },
         {
@@ -329,7 +329,7 @@ export default function LandingPage() {
           quote: "أجد دائماً مقاسات مناسبة لأطفالي.",
           tag: "راضي",
           avatarSrc: "https://pixabay.com/get/ge8c8d9dad9fb92f5fe8284b734f33ea5efaea692320f3fdfe4ca7255b61af189e89a74fb02935333947e7af71d3f1c27_1280.jpg",
-          imageSrc: "https://pixabay.com/get/gaf7a7a135e6b7b2e2b57350ae0ee24c2820358bd1deb4acb2ef1371c14b52192ab9dac7406e955699453d27b583303abc8a01321918805265347c027aa7c0280_1280.jpg",
+          imageSrc: "https://pixabay.com/get/gaf7a7a135e6b7b2e2b57350ae0ee24c2820358bd1deb4acb2ef1371c14b52192ab9dac7406e955699453d27b583303abc8a01321918805265347c027aa7c0280_1280.jpg?_wi=2",
           imageAlt: "happy customer fashion store",
         },
         {
@@ -340,7 +340,7 @@ export default function LandingPage() {
           quote: "سرعة في التوصيل وتغليف رائع.",
           tag: "راضي",
           avatarSrc: "https://pixabay.com/get/g9a317c85b83a86b2c7ec185888793716d6560bff76813fcadd046651a135a4dc5a323b26c612bd07ae000ca3456ad49cc5342bb3408ea0e76ff89c868e539c41_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g768a99997e62634a628f0d4d9e6e769864610fe3595206d16915c23a8e2c6456f9763c606ba7742f85aea49da199b48b6607cbd83293b5489b57ff06bed4f946_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g768a99997e62634a628f0d4d9e6e769864610fe3595206d16915c23a8e2c6456f9763c606ba7742f85aea49da199b48b6607cbd83293b5489b57ff06bed4f946_1280.jpg?_wi=2",
           imageAlt: "happy customer fashion store",
         },
         {
@@ -351,7 +351,7 @@ export default function LandingPage() {
           quote: "أنصح الجميع بزيارة المتجر.",
           tag: "راضي",
           avatarSrc: "https://pixabay.com/get/gfd1be17b1d3a108b5576700b3b9e2d4afb32ff00c99fb9be7ef069cdf07cf44e9937896c1c18f8f6c6711458149c7ea0bf040c7de747092ad0556132b1def9bc_1280.jpg",
-          imageSrc: "https://pixabay.com/get/g3b4ee2c47cb553d49c6b985c774f677c5c0f4d9cf500c117feb1aaf49f43ac34ea97d391679bcfc3577e1e02010323443ad86fa2e560e31485b4cd7cb647e68d_1280.jpg",
+          imageSrc: "https://pixabay.com/get/g3b4ee2c47cb553d49c6b985c774f677c5c0f4d9cf500c117feb1aaf49f43ac34ea97d391679bcfc3577e1e02010323443ad86fa2e560e31485b4cd7cb647e68d_1280.jpg?_wi=2",
           imageAlt: "happy customer fashion store",
         },
       ]}
